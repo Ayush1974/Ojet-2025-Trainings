@@ -1,0 +1,14 @@
+<div>
+  <!-- Input field -->
+  <oj-input-text 
+      label-hint="Enter your name" 
+      raw-value="{{userName}}" 
+      required="true">
+  </oj-input-text>
+
+  <oj-button on-oj-action="[[submitForm]]" 
+             disabled="[[isButtonDisabled]]">
+    Submit
+  </oj-button>
+
+</div>
